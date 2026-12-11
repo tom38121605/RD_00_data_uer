@@ -1,0 +1,96 @@
+
+
+（待验证）
+
+测试步骤：
+ 1).  13151烧录到15356板 （K1, receiver, PID84, standard）
+     13151-usb_hub_receiver-bootloader-k1-PID84-v7041.hex
+     13151-usb_hub_receiver-standard-k1-PID84-v7041.zip
+
+2). 把15356板连接到Kata BST 主板上的 FPC 接口，再将该主板接入电脑
+    ( 或可以直接飞线 D+, D-, SWCLK, SWDIO到PC )
+
+ 补充1： 13151的最新固件也用于  orbit pro （同一款固件）
+ 补充2： Kata BST 主板 或烧录15151固件 （或者也叫15151板 -- 待验证）
+ 
+15356, KATA BST RADIO BOARD V1     //6根天线
+
+ 
+
+============================================
+
+
+应Jonah Kirby 11:**
+These are new I think. You need to buy them Morgan Colmer
+这些应该是新款。 Morgan Colmer，你得买下它们。
+
+
+//Jonathan Feldkamp 2026/12/11 11:39
+固件应该和现有的 Orbit Pro 无线电设备是一样的吧——引脚定义（pinout）我们也保持一致了吗？
+
+No pins used except antenna, so yes we will use same FW for testing. We will issue a new PID and FW for release but it will be the same code
+除了天线外，没有用到其他引脚，因此测试时我们将使用相同的固件（FW）。在正式发布时，我们会提供新的 PID 和固件，但其代码内容是一样的。
+
+---
+
+Morgan Colmer 11:41
+
+//Jonah Kirby 2026/12/11 11:39
+These are new I think. You need to buy them Morgan Colmer
+这些应该是新款。 Morgan Colmer，你得买下它们。
+
+We are trying to source everything now.
+我们目前正在设法采购所有物品。
+
+Perhaps Richard can look at the situation with the FW, I would prefer that we don't make assumptions about it and find out later there are some gotchas.
+或许可以让理查德（Richard）看看固件（FW）那边的情况；我倾向于不要先入为主地做假设，以免日后发现其中暗藏什么棘手的问题。
+
+how can we test that the radio board is working?
+我们该如何测试无线电板是否正常工作？
+
+---
+
+Jonah Kirby 11:44
+
+//Morgan Colmer 2026/12/11 11:43
+Perhaps Richard can look at the situation with the FW, I would prefer that we don't make assumptions about it and find out later there are...
+或许可以让理查德（Richard）看看固件（FW）那边的情况；我倾向于不要先入为主地做假设，以免日后发现其中暗藏什么棘手的问题。
+
+We did discuss it today and it should be fine..
+我们今天讨论过了，应该没问题。
+
+//Morgan Colmer 2026/12/11 11:44
+how can we test that the radio board is working?
+我们该如何测试无线电板是否正常工作？
+
+
+Flash the 13151 Receiver FW on it - I can give you the latest .
+Then plug in to the FPC port on the kata BST main board. Then plug that board into the computer. In theory it should all just work. You should see an extra 6x usb devices show up and you could test in Ommo service.
+
+为其刷入 13151 接收器固件（我可以提供最新版本）。
+接着，将其连接至 Kata BST 主板上的 FPC 接口，再将该主板接入电脑。理论上，一切应该就能正常运作了。此时你应该会看到系统多出 6 个 USB 设备，随后即可在 Ommo Service 中进行测试。
+
+Jonathan Feldkamp it would be most helpful if Morgan could actually track with Ommo service + app and compare against orbit pro
+乔：如果 Morgan 能实际使用 Ommo 服务和应用程序进行追踪，并与 Orbit Pro 进行比较，那就太好了。
+
+
+They could certainly get it built and confirm basic usb device functionality separate from the assembly. If they can make it to Huizhou before you leave with it working, you can try it yourself and see what you think qualitatively/ comparatively... and you could bring the functioning one back here so we can test next week as well..
+他们完全可以将其组装好，并在脱离整体装置的情况下，验证其作为 USB 设备的基本功能。如果他们能在你离开之前将其调试完毕并送达惠州，你就可以亲自试用一下，从主观感受或对比的角度看看效果如何……你还可以把这个能正常运作的设备带回来，这样我们下周也能进行测试。
+
+
+So Morgan Colmer you guys could probably try to tack some wire to the a mating connector and splice it to a usb plug in your office to see if you can get basic coms prior to a factory visit
+Morgan Colmer，你们或许可以尝试将导线连接到配套接头上，并将其接到办公室里的 USB 插头上，看看在实地考察工厂之前，能否实现基本的通信连接。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
