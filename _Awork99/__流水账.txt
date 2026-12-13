@@ -1,0 +1,14 @@
+
+
+That bootloader zip is the normal FW update package - it is an encrypted version of the HEX file that our software uses
+该压缩包是标准的固件更新包——它是我们软件所使用的 HEX 文件的加密版本
+
+can see the main application working
+
+
+
+
+
+
+
+
