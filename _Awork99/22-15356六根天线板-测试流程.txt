@@ -4,11 +4,11 @@
 
 测试步骤：
  1).  13151烧录到15356板 （K1, receiver, PID84, standard）
-     13151-usb_hub_receiver-bootloader-k1-PID84-v7041.hex
+     13151-usb_hub_receiver-bootloader-k1-PID84-v7041.hex   //err，找不到usb设备
      13151-usb_hub_receiver-standard-k1-PID84-v7041.zip
 
 2). 把15356板连接到Kata BST 主板上的 FPC 接口，再将该主板接入电脑
-    ( 或可以直接飞线 D+, D-, SWCLK, SWDIO到PC )
+    ( 测试时或可以直接飞线 D+, D-, SWCLK, SWDIO到PC )
 
  补充1： 13151的最新固件也用于  orbit pro （同一款固件）
  补充2： Kata BST 主板 或烧录15151固件 （或者也叫15151板 -- 待验证）
