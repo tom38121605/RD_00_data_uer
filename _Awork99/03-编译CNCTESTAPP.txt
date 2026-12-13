@@ -3,6 +3,8 @@
 
 1. 从github上clone最新的cnctestapplication
 
+1. 从github上clone最新的cnctestapplicationtestfile  拷贝到cnctestapplication目录里  （先备份旧的cnctestapplicationtestfile ） //待验证
+
 2. 双击 C:\workspace\cnctestapplication\CNCTestApplication.sln
 
 3. 菜单 Build\Configuration Manager...
